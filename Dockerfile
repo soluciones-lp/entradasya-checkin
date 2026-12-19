@@ -14,5 +14,6 @@ FROM gcr.io/distroless/static-debian12:nonroot
 WORKDIR /app
 COPY --from=build /out/checkin /app/checkin
 COPY sql ./sql
+USER nonroot
 EXPOSE 3007
 ENTRYPOINT ["/app/checkin"]
