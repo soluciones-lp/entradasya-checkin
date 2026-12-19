@@ -73,3 +73,14 @@ curl -X POST http://localhost:3007/checkin/scan -H "Authorization: Bearer <token
 ```
 
 Mientras `tickets` no esté listo, puedes simularlo con un pequeño servidor que responda a `/tickets/validate`.
+
+## Imagen firmada
+
+Cada push a `develop` que pasa los scanners y las pruebas publica `ghcr.io/soluciones-lp/entradasya-checkin:develop`, firmada con [Cosign](https://docs.sigstore.dev/). Para comprobar que la creó este pipeline y que nadie la cambió:
+
+```bash
+docker login ghcr.io     # usuario de GitHub y un token (classic) con permiso read:packages
+cosign verify ghcr.io/soluciones-lp/entradasya-checkin:develop \
+  --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+  --certificate-identity https://github.com/soluciones-lp/entradasya-checkin/.github/workflows/ci.yml@refs/heads/develop
+```
