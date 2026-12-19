@@ -18,7 +18,7 @@ import (
 	"github.com/joho/godotenv"
 )
 
-// Cuerpo de POST /checkin/scan según ../../contratos/checkin.md
+// Cuerpo de POST /checkin/scan según https://github.com/soluciones-lp/eventos/blob/main/contratos/checkin.md
 type scanRequest struct {
 	Code    string `json:"code"`
 	EventID string `json:"eventId"`

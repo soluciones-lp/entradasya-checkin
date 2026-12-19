@@ -7,7 +7,7 @@
 | **Puerto** | 3007 |
 | **Base de datos** | `checkin_db` (usuario `checkin_user`) |
 | **Llama a** | `tickets` |
-| **Contrato** | [contratos/checkin.md](../../contratos/checkin.md), [contratos/tickets.md](../../contratos/tickets.md) y [acuerdos globales](../../contratos/00-acuerdos-globales.md) |
+| **Contrato** | [contratos/checkin.md](https://github.com/soluciones-lp/eventos/blob/main/contratos/checkin.md), [contratos/tickets.md](https://github.com/soluciones-lp/eventos/blob/main/contratos/tickets.md) y [acuerdos globales](https://github.com/soluciones-lp/eventos/blob/main/contratos/00-acuerdos-globales.md) |
 
 Controla el ingreso a los eventos. Cada entrada se puede usar **una sola vez**.
 
